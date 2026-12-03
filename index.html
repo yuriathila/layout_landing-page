@@ -30,27 +30,29 @@
 
   <body class="page__body">
     <header class="header">
-      <div class="header__content">
-        <div class="top-bar">
-          <a href="#" class="top-bar__logo">
-            <img src="./assets/images/logo.png" alt="BOSE logo" />
-          </a>
-          <div class="top-bar__icons">
-            <a href="#" class="icon icon--phone"></a>
-            <a href="#menu" class="icon icon--menu"></a>
+      <div class="container">
+        <div class="header__content">
+          <div class="top-bar">
+            <a href="#" class="top-bar__logo">
+              <img src="./assets/images/logo.png" alt="BOSE logo" />
+            </a>
+            <div class="top-bar__icons">
+              <a href="#" class="icon icon--phone"></a>
+              <a href="#menu" class="icon icon--menu"></a>
+            </div>
           </div>
-        </div>
-        <div class="header__bottom">
-          <h1 class="header__title">
-            Your senses.
-            <br>Set free.
-          </h1>
+          <div class="header__bottom">
+            <h1 class="header__title">
+              Your senses.
+              <br>Set free.
+            </h1>
+          </div>
         </div>
       </div>
     </header>
 
     <aside class="menu page__menu" id="menu">
-      <div class="menu__content">
+      <div class="container">
         <div class="top-bar">
           <a href="#" class="top-bar__logo">
             <img src="./assets/images/logo.png" alt="Bang & Olufsen logo" />
@@ -97,7 +99,7 @@
           <section class="recommended" id="recommended">
             <h2 class="section-title">Recommended</h2>
             <div class="recommended__products">
-              <article class="product">
+              <article class="product recommended__product">
                 <img
                   src="./assets/images/product-1.png"
                   alt="BEOSOUND A5"
@@ -109,7 +111,7 @@
                 </p>
                 <p class="product__price">$ 1299.00</p>
               </article>
-              <article class="product">
+              <article class="product recommended__product">
                 <img
                   src="./assets/images/product-2.png"
                   alt="BEOPLAY HX"
@@ -121,7 +123,7 @@
                 </p>
                 <p class="product__price">$ 3199.00</p>
               </article>
-              <article class="product">
+              <article class="product recommended__product">
                 <img
                   src="./assets/images/product-3.png"
                   alt="BEOSOUND THEATRE"
@@ -137,15 +139,107 @@
           </section>
           <section class="categories" id="categories">
             <h2 class="section-title">Sound. Vision. It’s your pick.</h2>
-          </section>
-          <section class="how-to-buy" id="about-us">
-            <h2 class="section-title">Timeless, for 50 years and counting</h2>
-          </section>
-          <section class="contacts" id="contact-us">
-            <h2 class="section-title">Contact us</h2>
+
+            <div class="categories__wrapper">
+              <article class="category">
+                <div class="category__photos">
+                  <a href="#portable-speakers-1" class="category__link">
+                    <img
+                        class="category__photo"
+                        src="./assets/images/product-5.png"
+                        alt="Portable speakers"
+                    />
+                  </a>
+
+                  <a href="#portable-speakers-2" class="category__link">
+                    <img
+                      class="category__photo"
+                      src="./assets/images/product-6.png"
+                      alt="Portable speakers"
+                    />
+                  </a>
+                </div>
+                <h3 class="category__title">Portable speakers</h3>
+              </article>
+
+              <article class="category">
+                <div class="category__photos">
+                  <a href="#Earphones-1" class="category__link">
+                    <img
+                        class="category__photo"
+                        src="./assets/images/product-7.png"
+                        alt="Earphones"
+                    />
+                  </a>
+
+                  <a href="#Earphones-2" class="category__link">
+                    <img
+                      class="category__photo"
+                      src="./assets/images/product-8.png"
+                      alt="Earphones"
+                    />
+                  </a>
+                </div>
+                <h3 class="category__title">Earphones</h3>
+              </article>
+
+              <article class="category">
+                <div class="category__photos">
+                  <a href="#Smart Home-1" class="category__link">
+                    <img
+                        class="category__photo"
+                        src="./assets/images/product-9.png"
+                        alt="Smart Home"
+                    />
+                  </a>
+
+                  <a href="#Smart Home-2" class="category__link">
+                    <img
+                      class="category__photo"
+                      src="./assets/images/product-10.png"
+                      alt="Smart Home"
+                    />
+                  </a>
+                </div>
+                <h3 class="category__title">Smart Home</h3>
+              </article>
+            </div>
           </section>
         </div>
       </div>
+
+      <section class="how-to-buy" id="about-us">
+        <img
+          src="./assets/images/product-4.png"
+          alt="How to buy"
+          class="how-to-buy__image"
+        />
+
+        <div class="how-to-buy__info">
+          <div class="container">
+            <div class="how-to-buy__content">
+              <h2 class="
+              section-title
+              how-to-buy__title">
+                Timeless, for 50 years and counting
+              </h2>
+              <p class="how-to-buy__description">
+                Bang & Olufsen is expanding its Recreated Classics Program with
+                the launch of Beosystems – a limited edition music system that
+                transcends time by bridging the gap between one of our iconic
+                designs from 1972 and today’s cutting-edge digital technology.
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </section>
+
+
+      <section class="contacts" id="contact-us">
+        <h2 class="section-title">Contact us</h2>
+      </section>
+
     </main>
 
     <footer class="footer"></footer>
